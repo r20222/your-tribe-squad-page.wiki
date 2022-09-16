@@ -1,4 +1,6 @@
-![IMG_20220916_140804](https://user-images.githubusercontent.com/101579892/190637202-27c84f87-1e87-4b6a-9802-5dc8f1a1d754.jpg)
+
+![schets 1](https://user-images.githubusercontent.com/101579892/190637795-8bf8cf26-ec43-4d2c-9824-b1c0f5b55a98.jpg)
+
 
 ![IMG_20220916_140737](https://user-images.githubusercontent.com/101579892/190637269-b5f412b3-dbf1-45db-a3b0-67c4459d03eb.jpg)
 
