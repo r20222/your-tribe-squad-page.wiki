@@ -8,4 +8,4 @@
 
 ![IMG_20220916_140747](https://user-images.githubusercontent.com/101579892/190637328-ab2d0189-f0b9-4bd1-a13a-d0831b4d70fa.jpg)
 
-![IMG_20220916_140804](https://user-images.githubusercontent.com/101579892/190637349-e36e6a97-d6d4-452e-883c-380138b50dec.jpg)
+
