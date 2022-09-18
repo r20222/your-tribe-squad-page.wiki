@@ -1,22 +1,16 @@
-Na de analyse, ben ik door gegaan met het schetsen van verschillende ontwerpen van mijn visitekaartje.
+In deze week hebben we als team vooral gebrainstormd over wat voor soort squad-page we nu willen maken. Er kwam van iedereen hele goeie ideeën uit en we hebben besloten om van iedereen een idee te pakken en dit te gebruiken voor de squad-page. Als team hebben we ook een Team Canvas ingevuld. Hier hebben we geschreven welke teamdoelen, waarden, verwachtingen en persoonlijke doelen we hebben. Het is voor ons belangrijk om tijdens dit project, iedereens persoonlijke doelen en teamdoelen te behalen.
 
 ## 1️⃣ Schetsen
 ### 📃 Papier
 
 ### **Versie 1**
-Hier had ik gezocht naar inspiratie op Pinterest. Ik had de gedachte om een echt 'bedrijf' kaartje te maken, maar dan gedigitaliseerd. Toch had ik het gevoel dat er een hoop informatie niet verwerkt kan worden op zo'n klein kaartje en begon ik verder te ontwerpen naar een geschikter design. Ook hadden we een workshop gekregen over Visual Interface Design. Hier stond de visuele hiërarchie centraal. Dit houdt in dat alle belangrijke informatie in het visitekaartje, gehighlight moest worden. Welke informatie op je visitekaartje is belangrijk voor iemand die voor het eerst je visitekaartje bekijkt? Dat heb ik met een gele marker gemarkeerd. 
+We hadden besloten dat iedereen totaal 8 verschillende ontwerpen maakt van een squad-page. Als iedereen er 8 had gemaakt, lieten we het aan elkaar zien en gaven we elkaar informatie over waarom nu dit ontwerp. Uit deze 8, ontwerpen, moest ieder 2 eigen ontwerpen kiezen waarvan je denkt dat je die het leukst vindt. En Aan de hand daarvan, hebben we van elk teamlid 1 ontwerp gekozen waarvan we denken dat die het leukst is. Uiteindelijk hadden we totaal 4 ontwerpen over, en maakte we als team het laatste beslissing over welk ontwerp wint. We hebben gezamenlijk voor Elina haar ontwerp gekozen, maar hebben iedereens ideeën in het ontwerp verwerkt.
 
-
-
-### **Versie 2 & 3**
-Zoals je kan zien heb ik verder door geëxperimenteerd met andere ontwerpen voor mijn visitekaartje. Ik heb gemarkeerd dat mijn naam en foto een zeer belangrijk onderdeel is van de visuele hiërarchie.
-
-
-
-### **Versie 4 & 5**
-Nu werd het iets lastiger. Binnen een bepaalde tijd moest ik enkele verschillende designs klaar hebben, dit is het resultaat ervan. Ik heb gekozen voor vooral witregels bij mijn naam, zo weet je om wie het gaat en staat mijn naam centraal.
+### Ontwerp Elina
+### Ontwerp Amber
+### Ontwerp Merel
+### Ontwerp Roelie
 
 
 
 ### **Definitieve schets**
-Dit is mijn definitieve ontwerp van mijn visitekaartje. Ik heb al enkele dingen verteld over waarom ik voor bepaalde onderdelen heb gekozen. Wat misschien nog onduidelijk is, is waar komt de rest van de inhoud? Het vak was te klein, maar de rest van de inhoud komt onder het kopje 'Waarom DFND?'. 
