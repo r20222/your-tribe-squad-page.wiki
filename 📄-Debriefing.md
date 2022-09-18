@@ -10,4 +10,4 @@ Eerstejaars studenten van de opleiding FDND hadden de opdracht om een eigen visi
 Na het volgen van de leertaak heb je zelf een visitekaartje ontworpen en gemaakt. Het is nu de taak aan jou en je groepje om een squad-page te maken waarin je alle visitekaartjes ziet van je eigen squad.
 
 ## :pushpin: Doelstelling
-De doelstelling van de opdracht is of je de development-lifecycle begrijpt en dit goed toe kan passen op je your-tribe-squad-page project.
+De doelstelling van de opdracht is of je de development-lifecycle begrijpt, hoe je als team samenwerkt via GitHub en dit goed toe kan passen op je your-tribe-squad-page project.
