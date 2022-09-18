@@ -8,4 +8,4 @@ Kijk door onze wiki:
 * 🎮  [Testen](https://github.com/r20222/your-tribe-squad-page/wiki/%F0%9F%8E%AE-Testen)
 
 Neem eens een kijkje door de applicatie:
-* 💻 [Code]()
+* 💻 [Code](https://github.com/r20222/your-tribe-squad-page)
