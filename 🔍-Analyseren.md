@@ -1,0 +1,5 @@
+## :books: Opdracht
+In deze sprint ga ik werken aan mijn eigen visitekaartje. Dit is een opdracht wat alle eerstejaars van de opleiding FDND moeten doen, om geïntroduceerd te worden met HTML & CSS en eventueel Javascript (voor de liefhebbers). De squad-leaders hebben alvast een voorproefje gemaakt, en daaruit mag ik het visitekaartje verder gaan personaliseren naar mijn wensen. Het is de bedoeling dat het visitekaartje, informatie over jou bevat, zodat mensen die je beter willen leren kennen dat allemaal kunnen lezen in het visitekaartje.
+
+## 🔍 Analyse
+Deze week hadden we een college gekregen over de development-lifecycle. Wat dit in houdt, is dat als je met een project bezig bent, je aan enkele fases moet gaan houden zodat je een gestructureerd ontwerp hebt van je eigen visitekaartje. Als eerste komt analyseren. Ik heb goed gekeken naar de instructies van de leertaak. Wat moet er precies gedaan worden? Wat heb ik al gedaan? Waar heb ik moeite mee en zal ik vragen over moeten stellen? Welke inhoud is belangrijk voor mijn visitekaartje? Ik heb eerder met HTML & CSS gewerkt, dus tot nu toe had ik geen uitdagingen. 
