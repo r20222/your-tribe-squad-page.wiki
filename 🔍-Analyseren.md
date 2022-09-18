@@ -2,4 +2,4 @@
 In deze sprint gaan we in teams werken aan een squad-page. Ook wel een overzichtspagina waarin alle visitekaartjes van je squad worden laten zien.  Dit is een opdracht wat alle eerstejaars van de opleiding FDND moeten doen, om te leren hoe je samenwerkt aan één opdracht via GitHub. 
 
 ## 🔍 Analyse
-Omdat je natuurlijk niet altijd alleen werkt, was het nu tijd om samen te werken aan een squad-page.
+We hebben de afgelopen week een aantal colleges gehad. Een voorbeeld hiervan is mediaqueries. Wat dit in houdt, is dat je squad-page door verschillende apparaten bezocht gaat worden, mobiel maar ook desktop. Het is dus belangrijk dat we dit implementeren op onze squad-page. Als eerste komt analyseren. Als team hebben we goed gekeken naar de leertaken. Wat moet er precies gedaan worden? Wat hebben we al gedaan? Waar hebben we moeite mee en zullen er vragen over gesteld moeten worden? 
