@@ -1,1 +1,1 @@
-Het testen vonden we ook een belangrijk onderdeel bij het project. Zo konden we zien of bepaalde elementen goed passen bij onze squad-page. 
+Het testen vonden we ook een belangrijk onderdeel bij het project. Zo konden we zien of bepaalde elementen goed passen bij onze squad-page en of alles wert zoals we het willen.
