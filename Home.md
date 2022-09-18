@@ -1,6 +1,6 @@
 Kijk door onze wiki:
 
-* 📄  [Debriefing](https://github.com/Amberhva/your-tribe-profile-card/wiki/%F0%9F%93%84-Debriefing)
+* 📄  [Debriefing](https://github.com/r20222/your-tribe-squad-page/wiki/%F0%9F%93%84-Debriefing)
 * 🔍 [Analyseren](https://github.com/Amberhva/your-tribe-profile-card/wiki/%F0%9F%94%8D-Analyseren)
 * ✏️  [Ontwerpen](https://github.com/Amberhva/your-tribe-profile-card/wiki/%E2%9C%8F%EF%B8%8F-Ontwerpen)
 * 🔨  [Bouwen](https://github.com/Amberhva/your-tribe-profile-card/wiki/%F0%9F%94%A8-Bouwen)
