@@ -1,1 +1,1 @@
-Van wat ik tot nu toe begrijp, is integreren je project online zetten? Zo ja, dan heb ik dit gedaan door updates van mijn visitekaartje te pushen in GitHub.
+Van wat we tot nu toe begrijpen, is integreren je project online zetten? Zo ja, dan hebben we dit gedaan door updates van onze squad-page te pushen in GitHub.
