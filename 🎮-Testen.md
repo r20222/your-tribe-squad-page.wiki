@@ -1,0 +1,1 @@
+Het testen vond ik ook een belangrijk onderdeel bij het project. Zo kon ik zien of bepaalde elementen goed passen bij mijn visitekaartje. Zoals de knop bijvoorbeeld, dit heb ik nog niet eerder gedaan en moet ik dus continu testen om mijn resultaat te behalen.
