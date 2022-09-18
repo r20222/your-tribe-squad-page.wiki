@@ -1,5 +1,5 @@
 ## :books: Opdracht
-In deze sprint gaan we in teams werken aan een sqquad-page. Ook wel een overzichtspagina waarin alle visitekaartjes van je squad worden laten zien.  Dit is een opdracht wat alle eerstejaars van de opleiding FDND moeten doen, om te leren hoe je samenwerkt aan één opdracht via GitHub. 
+In deze sprint gaan we in teams werken aan een squad-page. Ook wel een overzichtspagina waarin alle visitekaartjes van je squad worden laten zien.  Dit is een opdracht wat alle eerstejaars van de opleiding FDND moeten doen, om te leren hoe je samenwerkt aan één opdracht via GitHub. 
 
 ## 🔍 Analyse
-Deze week hadden we een college gekregen over de development-lifecycle. Wat dit in houdt, is dat als je met een project bezig bent, je aan enkele fases moet gaan houden zodat je een gestructureerd ontwerp hebt van je eigen visitekaartje. Als eerste komt analyseren. Ik heb goed gekeken naar de instructies van de leertaak. Wat moet er precies gedaan worden? Wat heb ik al gedaan? Waar heb ik moeite mee en zal ik vragen over moeten stellen? Welke inhoud is belangrijk voor mijn visitekaartje? Ik heb eerder met HTML & CSS gewerkt, dus tot nu toe had ik geen uitdagingen. 
+Omdat je natuurlijk niet altijd alleen werkt, was het nu tijd om samen te werken aan een squad-page.
