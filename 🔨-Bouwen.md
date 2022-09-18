@@ -1,8 +1,6 @@
-Mijn bouwfase begon met het forken van de GitHub Repository vanuit school. 
+Onze bouwfase begon met het forken van de GitHub Repository vanuit school. 
 
 ## Week 1
-Ik begon met het volgen van de instructions op de GitHub van de school. Hier ben ik stap voor stap doorheen gegaan en heb ik ook gekeken wat nu de deeltaken zijn. Eenmaal gelezen ben ik begonnen met het veranderen van de profielfoto. Ik heb mijn eigen profielfoto toegevoegd en de naam naar mijn naam veranderd. Het gaat natuurlijk om mijn visitekaartje.
+In deze week hebben we als team vooral gebrainstormd over wat voor soort squad-page we nu willen maken. Er kwam van iedereen hele goeie ideeën uit en we hebben besloten om van iedereen een idee te pakken en dit te gebruiken voor de squad-page. Als team hebben we ook een Team Canvas ingevuld. Hier hebben we geschreven welke teamdoelen, waarden, verwachtingen en persoonlijke doelen we hebben. Het is voor ons belangrijk om tijdens dit project, iedereens persoonlijke doelen en teamdoelen te behalen.
 
-De simpele dingen eenmaal veranderd, ben ik aan de slag gegaan met het veranderen van de achtergrond kleur en de kleuren van de tekst. Dit is soepel verlopen. Uiteindelijk nadat ik een definitieve schets heb gemaakt van mijn ontwerp, heb ik een kopie gemaakt van mijn project en ben ik vanuit de kopie, aan de slag gegaan met mijn uiteindelijke design. 
-
-Ik heb een achtergrond foto kunnen gebruiken van één van mijn foto's (fotografie is een hobby van me) en een knop toegevoegd zodat de gebruiker meer informatie over mij te weten kan komen. De knop werkt nog niet. 
+Nadat we ons idee op papier hadden opgeschreven, was het tijd om officieel te werken aan het project. 
