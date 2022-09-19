@@ -11,6 +11,8 @@ We hadden besloten dat iedereen totaal 8 verschillende ontwerpen maakt van een s
 
 ![DesignsAmber](https://user-images.githubusercontent.com/112861033/190969211-fadc7c88-95dc-48ef-ab8e-deccf7868e14.jpeg)
 
+Ik heb een hoop inspiratie opgedaan op het internet. Als je kijkt, links-onderin op de foto, dan heeft het de lay-out van Netflix. Dit heb ik gekozen om ons team een uitdaging te geven. Ook had ik een idee genaamd vinyl. Omdat iedereen, elke dag zo bezig is met muziek. Al is het muziek maken of luisteren, dacht ik dat het me leuk leek om daar iets mee te doen. De rest van de ontwerpen heb ik wat makkelijker gemaakt, zodat we een design hebben wat niet al te moeilijk is voor ons.
+
 ### Ontwerp Merel
 ### Ontwerp Roelie
 ![IMG_20220916_140716](https://user-images.githubusercontent.com/101579892/190638451-ad9ac4dc-f2b2-41d0-86a3-74ea0505db33.jpg)
