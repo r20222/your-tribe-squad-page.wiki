@@ -17,7 +17,11 @@ Ik heb een hoop inspiratie opgedaan op het internet. Als je kijkt, links-onderin
 ### Ontwerp Roelie
 ![IMG_20220916_140716](https://user-images.githubusercontent.com/101579892/190638451-ad9ac4dc-f2b2-41d0-86a3-74ea0505db33.jpg)
 
+Dit waren mijn eerste paar ontwerpen. Ze zijn nog vrij simpel.
+
 ![schets 1](https://user-images.githubusercontent.com/101579892/190637795-8bf8cf26-ec43-4d2c-9824-b1c0f5b55a98.jpg)
+
+Op deze schets heb een klavertje 4 bedacht voor het geval de squad uit 4 personen bestond. Elk blaadje geeft dan een profiel weer.
 
 ![IMG_20220916_140737](https://user-images.githubusercontent.com/101579892/190637269-b5f412b3-dbf1-45db-a3b0-67c4459d03eb.jpg)
 
