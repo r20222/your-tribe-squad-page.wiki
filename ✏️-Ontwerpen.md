@@ -8,6 +8,9 @@ We hadden besloten dat iedereen totaal 8 verschillende ontwerpen maakt van een s
 
 ### Ontwerp Elina
 ### Ontwerp Amber
+
+![DesignsAmber](https://user-images.githubusercontent.com/112861033/190968934-c23dc7e0-996f-44a8-8b75-2b959018a6f5.jpeg)
+
 ### Ontwerp Merel
 ### Ontwerp Roelie
 ![IMG_20220916_140716](https://user-images.githubusercontent.com/101579892/190638451-ad9ac4dc-f2b2-41d0-86a3-74ea0505db33.jpg)
