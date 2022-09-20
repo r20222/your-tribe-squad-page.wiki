@@ -7,6 +7,13 @@ In deze week hebben we als team vooral gebrainstormd over wat voor soort squad-p
 We hadden besloten dat iedereen totaal 8 verschillende ontwerpen maakt van een squad-page. Als iedereen er 8 had gemaakt, lieten we het aan elkaar zien en gaven we elkaar informatie over waarom nu dit ontwerp. Uit deze 8, ontwerpen, moest ieder 2 eigen ontwerpen kiezen waarvan je denkt dat je die het leukst vindt. En Aan de hand daarvan, hebben we van elk teamlid 1 ontwerp gekozen waarvan we denken dat die het leukst is. Uiteindelijk hadden we totaal 4 ontwerpen over, en maakte we als team het laatste beslissing over welk ontwerp wint. We hebben gezamenlijk voor Elina haar ontwerp gekozen, maar hebben iedereens ideeën in het ontwerp verwerkt.
 
 ### Ontwerp Elina
+![WhatsApp Image 2022-09-20 at 12 51 54 PM (1)](https://user-images.githubusercontent.com/112861148/191240443-40cf7c5f-2603-4294-a970-661b3d42a211.jpeg)
+![WhatsApp Image 2022-09-20 at 12 51 54 PM (2)](https://user-images.githubusercontent.com/112861148/191240451-da2f1db3-4bfd-4464-a86c-7cee714a7c9f.jpeg)
+![WhatsApp Image 2022-09-20 at 12 51 55 PM (1)](https://user-images.githubusercontent.com/112861148/191240456-c26e36a6-e027-401d-a993-fcb885e04bef.jpeg)
+![WhatsApp Image 2022-09-20 at 12 51 55 PM](https://user-images.githubusercontent.com/112861148/191240459-370505f8-c0b8-42f0-812b-ee9673c6b19a.jpeg)
+![WhatsApp Image 2022-09-20 at 12 51 54 PM](https://user-images.githubusercontent.com/112861148/191240461-ad81ce19-7e9f-42d4-8641-82d047934167.jpeg)
+![WhatsApp Image 2022-09-12 at 12 37 13 PM](https://user-images.githubusercontent.com/112861148/191240466-dd1c0e27-3737-47ed-b590-b30cb06d37b5.jpeg)
+
 ### Ontwerp Amber
 
 ![DesignsAmber](https://user-images.githubusercontent.com/112861033/190969211-fadc7c88-95dc-48ef-ab8e-deccf7868e14.jpeg)
@@ -34,3 +41,4 @@ Deze laatste twee schetsen spreken voor zich.
 Bij deze vrolijke feest schetsen dacht ik aan ballonen en vlaggen waar dan een verwijzing in zou kunnen komen te staan naar onze profielpagina's.
 
 ### **Definitieve schets**
+![WhatsApp Image 2022-09-20 at 12 51 55 PM (2)](https://user-images.githubusercontent.com/112861148/191240624-58a3835e-1bb5-4eaf-8289-08e69b4c023c.jpeg)
