@@ -1,1 +1,5 @@
-hijijui
+* Analyseren
+* Ontwerpen
+* Bouwen
+* Integreren
+* Testen
