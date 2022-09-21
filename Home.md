@@ -7,7 +7,6 @@ Kijk door onze wiki:
 * 📑  [Integreren](https://github.com/r20222/your-tribe-squad-page/wiki/%F0%9F%93%91-Integreren)
 * 🎮  [Testen](https://github.com/r20222/your-tribe-squad-page/wiki/%F0%9F%8E%AE-Testen)
 * 🥅 [Persoonlijk proces & leerdoelen van Roelie](https://github.com/r20222/your-tribe-squad-page/wiki/Persoonlijk-proces-en-leerdoelen-van-Roelie)
-* 💯 [test](https://github.com/r20222/your-tribe-squad-page/wiki/test)
 
 Neem eens een kijkje door de applicatie:
 * 💻 [Code](https://github.com/r20222/your-tribe-squad-page)
