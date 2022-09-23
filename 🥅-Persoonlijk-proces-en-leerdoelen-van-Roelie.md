@@ -11,8 +11,10 @@ We hebben met elkaar heel veel schetsen gemaakt, we hebben onze schetsen met elk
 Ik vond het zelf persoonlijk heel moeilijk om onze definitieve schets te gaan bouwen omdat ik nog niet de kennis had over hoe ik dit moest aanpakken. Gelukkig had mijn teamgenoot Elina wel die kennis. Toen we eenmaal een goede opzet hadden van onze squad page lukte het mij om een matrix effect te maken in de tweede monitor, deze code heb ik overigens wel van internet gekopieerd en een klein beetje aangepast, want ik snap zelf nog niet alle javascript van dit effect. Ook heb ik bovenin de squad page een matrix spotify muziekje aangebracht die je op play kan drukken. We hebben samen aan dit project gewerkt via github. Ik heb hierdoor geleerd hoe het werkt met github desktop en het pullen en pushen van code.
 
 ```javascript
-var matrix= [0,1,2]
+function matrix () {
+  ctx.fillStyle = '#0001';
 ```
+Met dit bovenstaande stukje Javascript kan je bij ctx.fillStyle de achtergrondkleur van de monitor aanpassen.
 
 * Integreren
 
