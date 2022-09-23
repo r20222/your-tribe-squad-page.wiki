@@ -7,3 +7,7 @@ We hebben de afgelopen week een aantal colleges gehad. Een voorbeeld hiervan is 
 We hebben met elkaar een team canvas ingevuld met onder andere onze persoonlijke leerdoelen, verwachtingen en teamdoelen:
 
 ![Team Canvas The Imposters](https://user-images.githubusercontent.com/101579892/191757906-bba149f9-3cce-4764-b5ec-f1a609f9790b.jpg)
+
+## Mediaquery code van onze website
+
+`<link rel="stylesheet" href="styles/stylephone.css" media="(max-width: 500px)" />`
