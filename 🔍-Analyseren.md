@@ -11,3 +11,5 @@ We hebben met elkaar een team canvas ingevuld met onder andere onze persoonlijke
 ## Mediaquery code van onze website
 
 `<link rel="stylesheet" href="styles/stylephone.css" media="(max-width: 500px)" />`
+
+Deze code met mediaquery betekend dat, wanneer het scherm kleiner wordt dan 500px, er een tweede stylesheet bijkomt.
