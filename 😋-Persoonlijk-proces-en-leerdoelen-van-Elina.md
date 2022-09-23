@@ -6,3 +6,6 @@ Ik heb veel verschillende schetsen gemaakt waarvan we er 1 hadden gekozen. Aange
 
 * Bouwen
 Het bouwen was op het begin nog even moeilijk omdat je we veel ideeën hadden en niet wisten of het allemaal goed zou samenkomen. Maar ik heb mijn taken 1 voor 1 aangepakt en uiteindelijk ben ik heel blij met het resultaat.
+
+* Integreren
+Het pushen en committen vond ik best irritant want we hadden vaak conflicten waardoor er ook 1 keer iets mis was gegaan. Maar op het einde werden we er steeds handiger in
