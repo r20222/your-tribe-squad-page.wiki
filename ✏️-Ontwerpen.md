@@ -21,6 +21,25 @@ We hadden besloten dat iedereen totaal 8 verschillende ontwerpen maakt van een s
 Ik heb een hoop inspiratie opgedaan op het internet. Als je kijkt, links-onderin op de foto, dan heeft het de lay-out van Netflix. Dit heb ik gekozen om ons team een uitdaging te geven. Ook had ik een idee genaamd vinyl. Omdat iedereen, elke dag zo bezig is met muziek. Al is het muziek maken of luisteren, dacht ik dat het me leuk leek om daar iets mee te doen. De rest van de ontwerpen heb ik wat makkelijker gemaakt, zodat we een design hebben wat niet al te moeilijk is voor ons.
 
 ### Ontwerp Merel
+
+![image](https://user-images.githubusercontent.com/112861016/191939228-2ffde9b3-9f8a-43ee-97e8-690014561573.png)
+
+Dit waren mijn eerste twee schetsen. Ik wilde het allemaal een beetje simpel houden.
+
+![image](https://user-images.githubusercontent.com/112861016/191939382-03c5f56f-497d-4762-87b0-0a54343e8866.png)
+
+Hier wilde ik het nog steeds simpel houden, maar na een suggestie van een steamgenoot dacht ik aan een draaiend rad waar je rustig door alle foto's heen kon klikken (of als je op het "dit is de foto"-pijltje klikt, hij uit zichzelf begint te draaien en bij een random iemand uit zou  komen.
+
+![image](https://user-images.githubusercontent.com/112861016/191939661-dccbbcc3-9d0b-49b7-a6e6-98458d6b0704.png)
+
+Weer meer simpele opties, hier mer het idee dat er een klein beetje info tevoorschijn zou komen als je hovert bij de onderste en er gewoon onder bij de bovenste zodat je een klein beetje meer weet dan de naam en het gezicht van de persoon op wie je gaat klikken voordat je door wordt gestuurd naar hun profile card wanneer je besluit te klikken.
+
+![image](https://user-images.githubusercontent.com/112861016/191940554-85570538-4a22-4555-ac8f-4777cf08bbc2.png)
+
+Zelfde simpele schets, dit keer met de suggestie van een groepsfoto van de squad bovenaan. Ik begreep hier mogelijk nog niet dat de squad de hele klas is, niet alleen de groep waarmee me samenwerkten :')
+
+
+
 ### Ontwerp Roelie
 ![IMG_20220916_140716](https://user-images.githubusercontent.com/101579892/190638451-ad9ac4dc-f2b2-41d0-86a3-74ea0505db33.jpg)
 
